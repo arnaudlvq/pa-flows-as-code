@@ -7,7 +7,7 @@ description: Change, deploy, check or add a Power Automate flow kept as code in 
 
 The repo holds the wanted state of each flow. Power Automate only receives what the repo file says, through two tools: `mcp__pa-flows-as-code__plan` and `mcp__pa-flows-as-code__apply`.
 
-If the project has a flows doc (for example `docs/FLOWS.md`), read it first: it lists the flows and their project-specific constraints.
+If the project documents its flows (which flows exist, their constraints), read that doc first.
 
 ## Files
 
